@@ -10,7 +10,7 @@ export default function Navbar() {
   return (
     <nav className="bg-white shadow">
       <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
-        <Link to="/" className="font-bold text-xl">React-Ecom</Link>
+        <Link to="/" className="font-bold text-xl">React-Ecom by Alex Mendoza</Link>
         <div className="flex items-center space-x-4">
           <Link to="/">Tienda</Link>
           <Link to="/checkout">Carrito ({cart.length})</Link>
